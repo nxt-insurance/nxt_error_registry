@@ -1,4 +1,4 @@
-[![CircleCI](https://circleci.com/gh/nxt-insurance/nxt_error_registry.svg?style=svg)](https://circleci.com/gh/nxt-insurance/nxt_error_registry)
+[![CI](https://github.com/nxt-insurance/nxt_error_registry/actions/workflows/ci.yml/badge.svg)](https://github.com/nxt-insurance/nxt_error_registry/actions/workflows/ci.yml)
 
 # NxtErrorRegistry
 
